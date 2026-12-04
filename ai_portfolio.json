@@ -1,12 +1,12 @@
 {
   "version": 1,
   "initial_capital": 1000000,
-  "cash": 542025.7509811403,
-  "total_assets": 1003456.0009811403,
-  "total_profit": 3456.0009811402997,
-  "total_return_percent": 0.34560009811403,
-  "date": "2026-12-03",
-  "updated_at": "2026-12-03T06:27:01+08:00",
+  "cash": 482056.7509811403,
+  "total_assets": 1001632.0009811403,
+  "total_profit": 1632.0009811402997,
+  "total_return_percent": 0.16320009811402997,
+  "date": "2026-12-04",
+  "updated_at": "2026-12-04T09:47:30+08:00",
   "signal_queue": [
     {
       "signal_date": "2026-08-28",
@@ -2774,6 +2774,41 @@
       "first_buy_price": 1720.0,
       "sell_date": "2026-12-03",
       "sell_price": 1787.5000000000002
+    },
+    {
+      "signal_date": "2026-12-03",
+      "symbol": "6446",
+      "name": "藥華藥",
+      "market": "TWSE",
+      "reference_close": 1290.0,
+      "first_buy_trigger": 1290.0,
+      "status": "waiting",
+      "first_buy_allocation": 0.3,
+      "created_at": "2026-12-04T09:47:28+08:00"
+    },
+    {
+      "signal_date": "2026-12-03",
+      "symbol": "2301",
+      "name": "光寶科",
+      "market": "TWSE",
+      "reference_close": 230.0,
+      "first_buy_trigger": 230.0,
+      "status": "waiting",
+      "first_buy_allocation": 0.3,
+      "created_at": "2026-12-04T09:47:28+08:00"
+    },
+    {
+      "signal_date": "2026-12-03",
+      "symbol": "7717",
+      "name": "萊德光電-KY",
+      "market": "TPEX",
+      "reference_close": 700.0,
+      "first_buy_trigger": 700.0,
+      "status": "holding",
+      "first_buy_allocation": 0.3,
+      "created_at": "2026-12-04T09:47:28+08:00",
+      "first_buy_date": "2026-12-04",
+      "first_buy_price": 659.0
     }
   ],
   "holdings": [
@@ -2868,11 +2903,11 @@
       "market": "TPEX",
       "quantity": 73,
       "average_cost": 818.0,
-      "current_price": 817.0,
+      "current_price": 799.0,
       "invested": 59714.0,
-      "market_value": 59641.0,
-      "unrealized_profit": -73.0,
-      "unrealized_return_percent": -0.12224938875305623,
+      "market_value": 58327.0,
+      "unrealized_profit": -1387.0,
+      "unrealized_return_percent": -2.3227383863080684,
       "first_buy_date": "2026-12-02",
       "signal_date": "2026-12-01",
       "reference_close": 818.0,
@@ -2902,14 +2937,31 @@
       "market": "TPEX",
       "quantity": 34,
       "average_cost": 1720.0,
-      "current_price": 1635.0,
+      "current_price": 1620.0,
       "invested": 58480.0,
-      "market_value": 55590.0,
-      "unrealized_profit": -2890.0,
-      "unrealized_return_percent": -4.941860465116279,
+      "market_value": 55080.0,
+      "unrealized_profit": -3400.0,
+      "unrealized_return_percent": -5.813953488372093,
       "first_buy_date": "2026-12-02",
       "signal_date": "2026-12-01",
       "reference_close": 1720.0,
+      "buy_stage": 1,
+      "allocation_used": 0.3
+    },
+    {
+      "symbol": "7717",
+      "name": "萊德光電-KY",
+      "market": "TPEX",
+      "quantity": 91,
+      "average_cost": 659.0,
+      "current_price": 659.0,
+      "invested": 59969.0,
+      "market_value": 59969.0,
+      "unrealized_profit": 0.0,
+      "unrealized_return_percent": 0.0,
+      "first_buy_date": "2026-12-04",
+      "signal_date": "2026-12-03",
+      "reference_close": 700.0,
       "buy_stage": 1,
       "allocation_used": 0.3
     }
@@ -2941,6 +2993,20 @@
       "name": "敬鵬",
       "signal_date": "2026-11-27",
       "trigger_price": 59.2,
+      "status": "等待價格 ≤ 選股日收盤"
+    },
+    {
+      "symbol": "6446",
+      "name": "藥華藥",
+      "signal_date": "2026-12-03",
+      "trigger_price": 1290.0,
+      "status": "等待價格 ≤ 選股日收盤"
+    },
+    {
+      "symbol": "2301",
+      "name": "光寶科",
+      "signal_date": "2026-12-03",
+      "trigger_price": 230.0,
       "status": "等待價格 ≤ 選股日收盤"
     }
   ],
@@ -7885,6 +7951,19 @@
       "average_cost": 1625.0,
       "return_percent": 10.000000000000014,
       "holding_days": 2
+    },
+    {
+      "date": "2026-12-04",
+      "symbol": "7717",
+      "name": "萊德光電-KY",
+      "action": "買入",
+      "price": 659.0,
+      "quantity": 91,
+      "amount": 59969.0,
+      "allocation": "30%",
+      "reason": "即時價格 ≤ 觸發價格",
+      "signal_date": "2026-12-03",
+      "reference_close": 700.0
     }
   ],
   "performance": [
@@ -8370,6 +8449,13 @@
       "cash": 542025.7509811403,
       "return_percent": 0.34560009811403,
       "holding_count": 8
+    },
+    {
+      "date": "2026-12-04",
+      "total_assets": 1001632.0009811403,
+      "cash": 482056.7509811403,
+      "return_percent": 0.16320009811402997,
+      "holding_count": 9
     }
   ]
 }
