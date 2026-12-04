@@ -1,23 +1,38 @@
 {
   "source": "https://www.twse.com.tw/rwd/zh/fund/BFI82U",
   "unit": "億元",
-  "updated_at": "2026-12-03T16:49:55.629116+08:00",
+  "updated_at": "2026-12-04T23:45:40.012723+08:00",
   "latest": {
-    "date": "2026-12-03",
-    "foreign": 363.21,
-    "trust": 90.96,
-    "dealer": 72.3,
-    "total": 526.47,
+    "date": "2026-12-04",
+    "foreign": -412.18,
+    "trust": 74.05,
+    "dealer": -49.21,
+    "total": -387.34,
     "raw": {
-      "foreign_net": 36320693475,
-      "trust_net": 9096323391,
-      "dealer_proprietary_net": 4222435592,
-      "dealer_hedge_net": 3007713200,
-      "dealer_net": 7230148792,
-      "total_net": 52647165658
+      "foreign_net": -41218359239,
+      "trust_net": 7405251221,
+      "dealer_proprietary_net": -2745860765,
+      "dealer_hedge_net": -2175417321,
+      "dealer_net": -4921278086,
+      "total_net": -38734386104
     }
   },
   "history": [
+    {
+      "date": "2026-12-04",
+      "foreign": -412.18,
+      "trust": 74.05,
+      "dealer": -49.21,
+      "total": -387.34,
+      "raw": {
+        "foreign_net": -41218359239,
+        "trust_net": 7405251221,
+        "dealer_proprietary_net": -2745860765,
+        "dealer_hedge_net": -2175417321,
+        "dealer_net": -4921278086,
+        "total_net": -38734386104
+      }
+    },
     {
       "date": "2026-12-03",
       "foreign": 363.21,
