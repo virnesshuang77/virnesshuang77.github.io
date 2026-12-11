@@ -1,12 +1,12 @@
 {
   "version": 1,
   "initial_capital": 1000000,
-  "cash": 705826.2009811404,
+  "cash": 407776.20098114037,
   "total_assets": 1002690.2009811404,
   "total_profit": 2690.2009811403695,
   "total_return_percent": 0.269020098114037,
-  "date": "2026-12-10",
-  "updated_at": "2026-12-10T23:06:38+08:00",
+  "date": "2026-12-12",
+  "updated_at": "2026-12-12T00:08:07+08:00",
   "signal_queue": [
     {
       "signal_date": "2026-08-28",
@@ -2931,9 +2931,11 @@
       "market": "TWSE",
       "reference_close": 654.0,
       "first_buy_trigger": 654.0,
-      "status": "waiting",
+      "status": "holding",
       "first_buy_allocation": 0.3,
-      "created_at": "2026-12-09T20:23:36+08:00"
+      "created_at": "2026-12-09T20:23:36+08:00",
+      "first_buy_date": "2026-12-11",
+      "first_buy_price": 654.0
     },
     {
       "signal_date": "2026-12-09",
@@ -2942,9 +2944,11 @@
       "market": "TWSE",
       "reference_close": 1660.0,
       "first_buy_trigger": 1660.0,
-      "status": "waiting",
+      "status": "holding",
       "first_buy_allocation": 0.3,
-      "created_at": "2026-12-10T23:06:36+08:00"
+      "created_at": "2026-12-10T23:06:36+08:00",
+      "first_buy_date": "2026-12-11",
+      "first_buy_price": 1660.0
     },
     {
       "signal_date": "2026-12-09",
@@ -2958,6 +2962,45 @@
       "created_at": "2026-12-10T23:06:36+08:00",
       "first_buy_date": "2026-12-10",
       "first_buy_price": 673.0
+    },
+    {
+      "signal_date": "2026-12-10",
+      "symbol": "3491",
+      "name": "昇達科",
+      "market": "TPEX",
+      "reference_close": 1555.0,
+      "first_buy_trigger": 1555.0,
+      "status": "holding",
+      "first_buy_allocation": 0.3,
+      "created_at": "2026-12-12T00:08:05+08:00",
+      "first_buy_date": "2026-12-11",
+      "first_buy_price": 1555.0
+    },
+    {
+      "signal_date": "2026-12-10",
+      "symbol": "3293",
+      "name": "鈊象",
+      "market": "TPEX",
+      "reference_close": 818.0,
+      "first_buy_trigger": 818.0,
+      "status": "holding",
+      "first_buy_allocation": 0.3,
+      "created_at": "2026-12-12T00:08:05+08:00",
+      "first_buy_date": "2026-12-11",
+      "first_buy_price": 818.0
+    },
+    {
+      "signal_date": "2026-12-10",
+      "symbol": "4916",
+      "name": "事欣科",
+      "market": "TWSE",
+      "reference_close": 116.0,
+      "first_buy_trigger": 116.0,
+      "status": "holding",
+      "first_buy_allocation": 0.3,
+      "created_at": "2026-12-12T00:08:05+08:00",
+      "first_buy_date": "2026-12-11",
+      "first_buy_price": 116.0
     }
   ],
   "holdings": [
@@ -3045,6 +3088,91 @@
       "reference_close": 673.0,
       "buy_stage": 1,
       "allocation_used": 0.3
+    },
+    {
+      "symbol": "2395",
+      "name": "研華",
+      "market": "TWSE",
+      "quantity": 91,
+      "average_cost": 654.0,
+      "current_price": 654.0,
+      "invested": 59514.0,
+      "market_value": 59514.0,
+      "unrealized_profit": 0.0,
+      "unrealized_return_percent": 0.0,
+      "first_buy_date": "2026-12-11",
+      "signal_date": "2026-12-08",
+      "reference_close": 654.0,
+      "buy_stage": 1,
+      "allocation_used": 0.3
+    },
+    {
+      "symbol": "2345",
+      "name": "智邦",
+      "market": "TWSE",
+      "quantity": 36,
+      "average_cost": 1660.0,
+      "current_price": 1660.0,
+      "invested": 59760.0,
+      "market_value": 59760.0,
+      "unrealized_profit": 0.0,
+      "unrealized_return_percent": 0.0,
+      "first_buy_date": "2026-12-11",
+      "signal_date": "2026-12-09",
+      "reference_close": 1660.0,
+      "buy_stage": 1,
+      "allocation_used": 0.3
+    },
+    {
+      "symbol": "3491",
+      "name": "昇達科",
+      "market": "TPEX",
+      "quantity": 38,
+      "average_cost": 1555.0,
+      "current_price": 1555.0,
+      "invested": 59090.0,
+      "market_value": 59090.0,
+      "unrealized_profit": 0.0,
+      "unrealized_return_percent": 0.0,
+      "first_buy_date": "2026-12-11",
+      "signal_date": "2026-12-10",
+      "reference_close": 1555.0,
+      "buy_stage": 1,
+      "allocation_used": 0.3
+    },
+    {
+      "symbol": "3293",
+      "name": "鈊象",
+      "market": "TPEX",
+      "quantity": 73,
+      "average_cost": 818.0,
+      "current_price": 818.0,
+      "invested": 59714.0,
+      "market_value": 59714.0,
+      "unrealized_profit": 0.0,
+      "unrealized_return_percent": 0.0,
+      "first_buy_date": "2026-12-11",
+      "signal_date": "2026-12-10",
+      "reference_close": 818.0,
+      "buy_stage": 1,
+      "allocation_used": 0.3
+    },
+    {
+      "symbol": "4916",
+      "name": "事欣科",
+      "market": "TWSE",
+      "quantity": 517,
+      "average_cost": 116.0,
+      "current_price": 116.0,
+      "invested": 59972.0,
+      "market_value": 59972.0,
+      "unrealized_profit": 0.0,
+      "unrealized_return_percent": 0.0,
+      "first_buy_date": "2026-12-11",
+      "signal_date": "2026-12-10",
+      "reference_close": 116.0,
+      "buy_stage": 1,
+      "allocation_used": 0.3
     }
   ],
   "waiting": [
@@ -3074,13 +3202,6 @@
       "name": "敬鵬",
       "signal_date": "2026-11-27",
       "trigger_price": 59.2,
-      "status": "等待價格 ≤ 選股日收盤"
-    },
-    {
-      "symbol": "2345",
-      "name": "智邦",
-      "signal_date": "2026-12-09",
-      "trigger_price": 1660.0,
       "status": "等待價格 ≤ 選股日收盤"
     }
   ],
@@ -8406,6 +8527,71 @@
       "average_cost": 1470.0,
       "return_percent": 10.000000000000016,
       "holding_days": 4
+    },
+    {
+      "date": "2026-12-11",
+      "symbol": "2395",
+      "name": "研華",
+      "action": "買入",
+      "price": 654.0,
+      "quantity": 91,
+      "amount": 59514.0,
+      "allocation": "30%",
+      "reason": "2026-12-11 歷史最低價 647.0 ≤ 觸發價格 654.0；回補為觸發價限價單成交",
+      "signal_date": "2026-12-08",
+      "reference_close": 654.0
+    },
+    {
+      "date": "2026-12-11",
+      "symbol": "2345",
+      "name": "智邦",
+      "action": "買入",
+      "price": 1660.0,
+      "quantity": 36,
+      "amount": 59760.0,
+      "allocation": "30%",
+      "reason": "2026-12-11 歷史最低價 1530.0 ≤ 觸發價格 1660.0；回補為觸發價限價單成交",
+      "signal_date": "2026-12-09",
+      "reference_close": 1660.0
+    },
+    {
+      "date": "2026-12-11",
+      "symbol": "3491",
+      "name": "昇達科",
+      "action": "買入",
+      "price": 1555.0,
+      "quantity": 38,
+      "amount": 59090.0,
+      "allocation": "30%",
+      "reason": "2026-12-11 歷史最低價 1400.0 ≤ 觸發價格 1555.0；回補為觸發價限價單成交",
+      "signal_date": "2026-12-10",
+      "reference_close": 1555.0
+    },
+    {
+      "date": "2026-12-11",
+      "symbol": "3293",
+      "name": "鈊象",
+      "action": "買入",
+      "price": 818.0,
+      "quantity": 73,
+      "amount": 59714.0,
+      "allocation": "30%",
+      "reason": "2026-12-11 歷史最低價 781.0 ≤ 觸發價格 818.0；回補為觸發價限價單成交",
+      "signal_date": "2026-12-10",
+      "reference_close": 818.0
+    },
+    {
+      "date": "2026-12-11",
+      "symbol": "4916",
+      "name": "事欣科",
+      "action": "買入",
+      "price": 116.0,
+      "quantity": 517,
+      "amount": 59972.0,
+      "allocation": "30%",
+      "reason": "2026-12-11 歷史最低價 104.5 ≤ 觸發價格 116.0；回補為觸發價限價單成交",
+      "signal_date": "2026-12-10",
+      "reference_close": 116.0
     }
   ],
   "performance": [
@@ -8926,6 +9112,13 @@
       "cash": 705826.2009811404,
       "return_percent": 0.269020098114037,
       "holding_count": 5
+    },
+    {
+      "date": "2026-12-12",
+      "total_assets": 1002690.2009811404,
+      "cash": 407776.20098114037,
+      "return_percent": 0.269020098114037,
+      "holding_count": 10
     }
   ]
 }
