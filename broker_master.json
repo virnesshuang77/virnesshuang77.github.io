@@ -1,5 +1,5 @@
 {
-  "data_date": "2026-12-09",
+  "data_date": "2026-12-16",
   "source": "TWSE OpenAPI",
   "description": "證券商分公司基本資料",
   "total": 816,
@@ -1702,7 +1702,7 @@
       "broker_code": "703B",
       "broker_name": "致和-崇德",
       "open_date": "961112",
-      "address": "南市東區中華東路3段242號2樓",
+      "address": "台南市東區中華東路3段242號2、3樓",
       "phone": "06-2899000"
     },
     {
@@ -4850,7 +4850,7 @@
     },
     {
       "broker_code": "989J",
-      "broker_name": "元大-彰化民生",
+      "broker_name": "元大-彰化",
       "open_date": "960926",
       "address": "彰化縣彰化市中山路2段898號3樓",
       "phone": "04-7261988"
@@ -5426,7 +5426,7 @@
       "broker_code": "9B21",
       "broker_name": "台新-九如",
       "open_date": "1150406",
-      "address": "高雄市九如二路548號2樓",
+      "address": "高雄市九如二路548號2、3樓",
       "phone": "07-3122822"
     },
     {
